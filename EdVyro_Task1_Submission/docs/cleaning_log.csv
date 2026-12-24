@@ -1,0 +1,16 @@
+Issue,Rows affected / scope,Cleaning rule,Reason / assumption
+Exact duplicate rows,45,Removed exact copies using all-column equality,Prevents identical records from being counted twice.
+Repeated customer IDs after exact deduplication,18,Kept the row with the latest parsed last_updated value for each customer_id,The project pack says newest row wins when an ID repeats.
+City spelling and alias variants,59 raw distinct labels reviewed,Mapped recognized aliases and case/spacing variants to 18 standard city names,Ensures consistent grouping without changing city identity.
+Contract label variants,12 raw distinct labels reviewed,"Mapped monthly/M2M, one-year and two-year variants to the three allowed labels",Ensures contract categories are consistent.
+Payment method values outside allowed set,0,Set unrecognized values to blank,Avoids assigning an unsupported payment category.
+Age band values outside allowed set,0,Set unrecognized values to blank,Avoids guessing an age band.
+Invalid monthly charge values,5,Set values outside 299–2500 to blank,Uses the checker range; no fabricated replacement.
+Invalid tenure values,10,Set values outside 0–120 to blank,Uses the checker range; no fabricated replacement.
+Invalid speed test values,5,Set values outside 1–150 to blank,Uses the checker range; no fabricated replacement.
+Invalid support ticket values,2,Set values outside 0–60 to blank,Uses the checker range; no fabricated replacement.
+Invalid outage values,0,Set values outside 0–60 to blank,Uses a conservative broad validity range; IQR flags are reported separately.
+Invalid late payment values,0,Set values outside 0–12 to blank,Uses the data dictionary range.
+Invalid churn dates,138,Set dates before signup or after 2026-10-31 to blank,Maintains chronological validity.
+Non-churn customer churn fields,2136,Cleared churn_date and churn_reason where churned = No,These fields apply only to customers who churned.
+Missing source values,Not imputed,Preserved blank values; no mean/mode imputation,Avoids inventing customer information.

@@ -1,0 +1,39 @@
+{
+  "raw_rows": 3063,
+  "raw_columns": 19,
+  "exact_duplicate_rows_removed": 45,
+  "additional_duplicate_customer_rows_removed": 18,
+  "clean_rows": 3000,
+  "unique_customers": 3000,
+  "churned_customers": 864,
+  "churn_rate_pct": 28.8,
+  "mean_monthly_charges_inr": 797.06,
+  "median_tenure_months": 11.0,
+  "churn_rate_by_contract_pct": {
+    "Month-to-month": 37.42,
+    "One year": 20.92,
+    "Two year": 13.98
+  },
+  "most_common_churn_reason": "Price",
+  "missing_values_by_column": {
+    "customer_id": 0,
+    "signup_date": 0,
+    "city": 0,
+    "region": 0,
+    "plan": 0,
+    "contract": 0,
+    "payment_method": 96,
+    "age_band": 120,
+    "monthly_charges": 5,
+    "total_charges": 106,
+    "tenure_months": 10,
+    "support_tickets_90d": 2,
+    "outages_90d": 0,
+    "speed_test_pct": 5,
+    "late_payments_12m": 0,
+    "churned": 0,
+    "churn_date": 2282,
+    "churn_reason": 2136,
+    "last_updated": 0
+  }
+}

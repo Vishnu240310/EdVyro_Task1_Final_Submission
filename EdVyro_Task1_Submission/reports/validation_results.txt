@@ -1,0 +1,18 @@
+Rows in your file: 3,000
+PASS All needed columns are present
+PASS No exact duplicate rows
+PASS Each customer_id appears once
+PASS IDs have no spaces around them
+PASS signup_date is YYYY-MM-DD and real
+PASS city is one of the 18 standard names
+PASS plan is a standard plan
+PASS contract is one of 3 labels
+PASS payment_method is standard or blank
+PASS churned is Yes or No
+PASS monthly_charges is a number from 299 to 2,500 (or blank)
+PASS tenure_months is 0 to 120 (or blank)
+PASS speed_test_pct is 1 to 150 (or blank)
+PASS support_tickets_90d is 0 to 60 (or blank)
+PASS churn_date (when present) is ISO, after signup and not in the future
+Unique customers: 3,000 (the export covers 3,000 real customers)
+All rules pass. Now write your cleaning log and summary.

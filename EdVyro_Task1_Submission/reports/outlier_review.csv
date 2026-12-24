@@ -1,0 +1,8 @@
+column,Q1,Q3,lower_fence,upper_fence,flagged_values,action
+monthly_charges,648.0,899.0,271.5,1275.5,282,Review only; no automatic deletion
+total_charges,3477.25,15762.0,-14949.875,34189.125,160,Review only; no automatic deletion
+tenure_months,4.0,21.0,-21.5,46.5,97,Review only; no automatic deletion
+support_tickets_90d,0.0,1.0,-1.5,2.5,128,Review only; no automatic deletion
+outages_90d,0.0,2.0,-3.0,5.0,3,Review only; no automatic deletion
+speed_test_pct,77.0,95.0,50.0,122.0,7,Review only; no automatic deletion
+late_payments_12m,0.0,1.0,-1.5,2.5,58,Review only; no automatic deletion
